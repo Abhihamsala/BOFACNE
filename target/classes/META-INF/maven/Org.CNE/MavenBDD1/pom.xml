@@ -16,10 +16,11 @@
 </dependency>
 	<!-- for TDD BDD1framework->-->
 	<dependency>
-		<groupId>Org.testng</groupId>
-		<artifactId>testng</artifactId>
-		<version>7.8.0</version>
-	</dependency>
+    <groupId>org.testng</groupId>
+    <artifactId>testng</artifactId>
+    <version>7.10.2</version>
+    <scope>test</scope>
+   </dependency>
 		<dependency>
 		<groupId>io.cucumber</groupId>
 		<artifactId>cucumber-java</artifactId>
